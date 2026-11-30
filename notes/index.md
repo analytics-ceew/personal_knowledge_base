@@ -5,4 +5,15 @@
 
 ---
 
-No topic pages yet. Add notes to `raw/New_Notes.md` and ask for them to be ingested.
+## Thematic topics
+
+- [[Agriculture]] — Agricultural systems and the tools used to map them, including field boundary delineation.
+- [[Climate_Change]] — Climate impacts, hazards and adaptation, including extreme event datasets.
+- [[Remote_Sensing]] — Satellite and aerial Earth observation imagery, derived products and distribution standards.
+
+## Technology topics
+
+- [[Data]] — Datasets, data formats and storage standards, particularly cloud-native and open data.
+- [[Embeddings]] — Vector representations of data, including Earth observation embeddings.
+- [[Machine_Learning]] — ML models and methods, including segmentation and geospatial foundation models.
+- [[Python]] — Python packages, tooling and libraries, focused on geospatial and scientific work.
