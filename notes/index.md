@@ -1,7 +1,7 @@
 # Index
 
 **Summary**: Table of contents for all topic pages in this knowledge base.
-**Last updated**: 2026-11-30
+**Last updated**: 2026-12-03
 
 ---
 
@@ -13,6 +13,7 @@
 
 ## Technology topics
 
+- [[Agentic_Coding]] — AI coding agents and multi-agent systems: orchestration, context management and benchmarks.
 - [[Data]] — Datasets, data formats and storage standards, particularly cloud-native and open data.
 - [[Embeddings]] — Vector representations of data, including Earth observation embeddings.
 - [[Machine_Learning]] — ML models and methods, including segmentation and geospatial foundation models.
