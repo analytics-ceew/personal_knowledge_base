@@ -1,1 +1,20 @@
+# Obsidian local UI state
 .obsidian/workspace.json
+
+# Ingestion-pipeline source clippings — never tracked
+processed/
+Clippings/
+
+# MkDocs build output
+site/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python bytecode/cache
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store

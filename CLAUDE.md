@@ -37,6 +37,15 @@ When the user adds a new note to `raw/` and asks you to ingest it
 * Update `notes/index.md` with new pages and one-line descriptions.
 * Append an entry to `notes/log.md` with the date, source name, and what changed
 
+## Update the Website
+
+This vault is published as a MkDocs site on GitHub Pages at
+https://analytics-ceew.github.io/personal_knowledge_base/. After ingesting new notes:
+
+* Update the "Latest Finds" section in `notes/index.md` with the 3 most recently added notes, each from a different topic page.
+* Add any new topic page to the `nav:` list in `mkdocs.yml`, or it will not appear on the site.
+* Commit and push the changes to GitHub (`git add`, `git commit`, `git push`) so the site's GitHub Actions workflow rebuilds and redeploys automatically. `processed/` stays gitignored and is never pushed.
+
 ## List of Topics
 
 Here are some of the topics for the notes you may find. The topics can be Technology focused (i.e. Python, Xarray) or Theme focused (Climate Change, Agriculture). When deciding the main topic when a note covers both - use the theme focused topic as the primary topic.
